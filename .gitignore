@@ -1,0 +1,7 @@
+*.xlsx
+*.csv
+*.docx
+*.zip
+figures/
+results/
+.ipynb_checkpoints/
